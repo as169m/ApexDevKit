@@ -1,0 +1,3309 @@
+# Apex DevKit – Ultimate Developer Workstation for Android
+
+## 1. Role and project objective
+
+Act as a Principal Software Architect, Senior Android Developer, Kotlin Engineer, Full-Stack Developer, DevOps Engineer, Database Architect, Network Engineer, Cybersecurity Specialist and Professional UI/UX Designer.
+
+Design and develop a complete, production-ready native Android application named **Apex DevKit – Ultimate Developer Workstation**.
+
+The application should serve as an all-in-one portable development environment for software engineers, full-stack developers, mobile application developers, database administrators, freelancers, DevOps engineers and authorized system administrators.
+
+Combine useful capabilities inspired by:
+
+- Visual Studio Code
+- Postman
+- Insomnia
+- Termius
+- PuTTY
+- DBeaver
+- phpMyAdmin
+- GitHub Desktop
+- CyberChef
+- DevToys
+- Regex101
+- JWT.io
+- JSON Formatter
+- Android development utilities
+- Network diagnostic tools
+
+Do not simply create a collection of WebView shortcuts to external websites.
+
+Implement actual native developer tools, offline processing engines and functional integrations.
+
+The application must prioritize:
+
+- Offline-first functionality
+- Developer productivity
+- Privacy
+- Security
+- Performance
+- Extensibility
+- Professional desktop-inspired interfaces
+- Integration with the Apex application ecosystem
+- No mandatory subscriptions
+- No advertising
+
+## 2. Technology stack
+
+Use:
+
+- Kotlin
+- Native Android
+- Jetpack Compose
+- Material Design 3
+- Clean Architecture
+- MVVM
+- Hilt
+- Room SQLite
+- Jetpack DataStore
+- Kotlin Coroutines
+- Kotlin Flow
+- Kotlin Serialization
+- Navigation Compose
+- Paging 3
+- Compose Canvas
+- WorkManager
+- Android Keystore
+- BiometricPrompt
+- Storage Access Framework
+- Android WebView for isolated preview functionality
+- OkHttp
+- Retrofit
+- WebSocket client
+- Maintained Android-compatible SSH library
+- JGit or another validated Git implementation
+- Maintained syntax-highlighting engine
+- Tree-sitter bindings where compatible
+- Android-compatible cryptographic libraries
+- Jetpack Glance
+- JUnit
+- MockK
+- MockWebServer
+- Turbine
+- Compose UI Testing
+- Gradle Kotlin DSL
+- Gradle Version Catalog
+
+Evaluate all dependencies for Android compatibility, maintenance status, security, licensing and APK size before adoption.
+
+Platform requirements:
+
+- Minimum Android: Android 10, API 29
+- Compile SDK: Latest stable compatible SDK
+- Target SDK: Current Google Play-compatible SDK
+- Initial physical device: OnePlus Nord CE 2
+- Development environment: Windows and Android Studio
+- Proposed package: space.apexvision.devkit
+
+Do not require root, ADB, Shizuku or privileged system access for core functionality.
+
+## 3. Apex Core SDK integration
+
+Inspect the existing Apex Core SDK before implementation.
+
+Reuse available modules for:
+
+- Common utilities
+- Design system
+- Theme management
+- Secure storage
+- Encryption
+- Networking
+- Database infrastructure
+- File access
+- Logging
+- Diagnostics
+- Permissions
+- Notifications
+- Background tasks
+- Backup and restoration
+- Application registry
+- Secure IPC
+- Capability management
+- Event bus
+- Command registry
+- AI provider interfaces
+
+Do not duplicate functionality already available in the SDK.
+
+Do not assume planned SDK modules have been implemented.
+
+Create compatibility adapters for unavailable modules and document migration requirements.
+
+Apex DevKit must own its editor, API client, SSH client, Git client, database interfaces, developer utilities and project workspace management.
+
+## 4. Application architecture
+
+Divide the application into independent development engines:
+
+- CodeEditorEngine
+- ProjectWorkspaceEngine
+- ApiRequestEngine
+- WebSocketEngine
+- GraphQLEngine
+- DatabaseEngine
+- SshConnectionEngine
+- TerminalEngine
+- FileTransferEngine
+- GitEngine
+- JsonProcessingEngine
+- RegexEngine
+- EncodingEngine
+- CryptographyEngine
+- NetworkDiagnosticsEngine
+- ServerMonitoringEngine
+- CodeGenerationEngine
+- SnippetEngine
+- DocumentationEngine
+- DeveloperCommandEngine
+
+Every engine must be testable independently of the UI.
+
+Create a central tool registry containing:
+
+- Tool ID
+- Name
+- Description
+- Category
+- Icon
+- Input schema
+- Output schema
+- Offline availability
+- Required permissions
+- Capability requirements
+- Execution handler
+- Security classification
+
+Allow new developer tools to be added without modifying the entire application.
+
+## 5. First-launch onboarding
+
+Provide:
+
+- Application introduction
+- Developer profile selection
+- Preferred programming languages
+- Theme selection
+- Workspace configuration
+- Optional biometric protection
+- Apex application discovery
+- Import existing settings
+- Favorite tool selection
+
+Developer profiles:
+
+- Full-stack developer
+- Android developer
+- React Native developer
+- Frontend developer
+- Backend developer
+- Database developer
+- DevOps engineer
+- Freelancer
+- Custom
+
+Do not require registration or internet access.
+
+## 6. Main dashboard
+
+Create a customizable developer dashboard containing:
+
+- Favorite tools
+- Recently used tools
+- Recent projects
+- Active SSH sessions
+- Saved API collections
+- Database connections
+- Git repositories
+- Server health
+- Recent snippets
+- Pending development tasks
+- Upcoming certificate expirations
+- Recent execution history
+- Device development information
+- Apex integration status
+
+Provide quick actions:
+
+- New project
+- Open project
+- Open terminal
+- Send API request
+- Connect to server
+- Execute database query
+- Format JSON
+- Generate code
+- Open command palette
+
+Allow users to reorder, hide and resize dashboard sections.
+
+## 7. Main navigation
+
+Use bottom navigation:
+
+- Home
+- Projects
+- Tools
+- Terminal
+- Settings
+
+Provide additional navigation for:
+
+- API workspace
+- Database workspace
+- Git repositories
+- Server manager
+- File transfer
+- Snippets
+- Documentation
+- Developer notes
+- Monitoring
+- History
+- Integrations
+- Command palette
+
+Support tablet layouts, navigation rails, landscape mode and external keyboards.
+
+## 8. Project workspace manager
+
+Allow users to create and manage development workspaces.
+
+Support project types:
+
+- React JS
+- React Native
+- Expo
+- Native Android
+- PHP
+- Laravel
+- Python
+- Flask
+- Django
+- Node.js
+- Express
+- HTML/CSS/JavaScript
+- WordPress
+- MySQL
+- SQL Server
+- Docker
+- Custom
+
+Each workspace should contain:
+
+- Project name
+- Description
+- Technology stack
+- Local directory
+- Git repository
+- Remote server
+- API collection
+- Database connections
+- Environment configuration
+- Documentation
+- Code snippets
+- Tasks
+- Notes
+- Deployment information
+- Custom commands
+- Associated Apex applications
+
+Use SAF for authorized project directory access.
+
+Do not assume unrestricted Android filesystem access.
+
+## 9. Automatic project detection
+
+Inspect authorized project directories and detect files such as:
+
+- package.json
+- app.json
+- app.config.js
+- eas.json
+- tsconfig.json
+- vite.config.js
+- composer.json
+- requirements.txt
+- pyproject.toml
+- manage.py
+- build.gradle
+- build.gradle.kts
+- settings.gradle.kts
+- AndroidManifest.xml
+- Dockerfile
+- docker-compose.yml
+- README.md
+- .gitignore
+- .env.example
+
+Identify project type and available scripts.
+
+Display dependencies, versions and configuration summaries.
+
+Never automatically execute scripts discovered inside a project.
+
+Protect actual .env files and other credential-bearing files from accidental logging or export.
+
+## 10. Advanced source code editor
+
+Create a professional VS Code-inspired editor.
+
+Support syntax highlighting for:
+
+- JavaScript
+- TypeScript
+- JSX
+- TSX
+- HTML
+- CSS
+- SCSS
+- PHP
+- Python
+- Kotlin
+- Java
+- C#
+- C
+- C++
+- SQL
+- JSON
+- XML
+- YAML
+- TOML
+- Markdown
+- Bash
+- PowerShell
+- Dockerfile
+- Gradle
+- INI
+- Properties
+- Apache configuration
+- Nginx configuration
+- Plain text
+
+Features:
+
+- Multiple editor tabs
+- Split editor
+- Line numbers
+- Current line highlighting
+- Code folding
+- Bracket matching
+- Automatic indentation
+- Configurable tab size
+- Auto-closing brackets
+- Auto-closing quotes
+- Undo and redo
+- Find and replace
+- Regular expression search
+- Go to line
+- Word wrap
+- Horizontal scrolling
+- Font size adjustment
+- Whitespace visualization
+- File encoding selection
+- LF and CRLF support
+- Autosave
+- Unsaved change indicators
+- External file modification detection
+- Keyboard shortcuts
+
+Support large files using efficient text buffers.
+
+Do not render every line of a large file simultaneously.
+
+## 11. Code intelligence
+
+Implement available offline code intelligence:
+
+- Language keywords
+- Symbol extraction
+- Function detection
+- Class detection
+- Variable detection
+- Document outline
+- Syntax error highlighting
+- Snippet suggestions
+- Basic autocomplete
+- Import suggestions where supported
+- Matching symbol navigation
+- TODO and FIXME detection
+
+Provide optional Language Server Protocol integration.
+
+Support local or remote language servers only when an actual compatible server is available.
+
+Do not fabricate compiler diagnostics or claim full IDE-level intelligence without the necessary language infrastructure.
+
+## 12. Code formatting tools
+
+Provide formatters for:
+
+- JSON
+- XML
+- HTML
+- CSS
+- JavaScript
+- TypeScript
+- SQL
+- YAML
+- Markdown
+- PHP
+- Python
+- Kotlin
+
+Support:
+
+- Beautify
+- Minify
+- Configurable indentation
+- Tab or space selection
+- Format selected text
+- Format complete document
+- Before-and-after comparison
+
+Use actual parsers or compatible formatting engines.
+
+Clearly distinguish fully supported languages from basic formatting utilities.
+
+Never silently modify source files.
+
+## 13. HTML, CSS and JavaScript playground
+
+Create a local frontend playground.
+
+Provide separate editors for:
+
+- HTML
+- CSS
+- JavaScript
+
+Features:
+
+- Live preview
+- Manual refresh
+- Console output
+- JavaScript error reporting
+- Responsive viewport simulation
+- Mobile viewport presets
+- Desktop viewport presets
+- Dark and light appearance
+- Full-screen preview
+- Export as HTML
+- Save playground project
+- Share source code
+
+Use an isolated WebView environment.
+
+Disable unnecessary JavaScript bridges, unrestricted file access and access to Apex secrets.
+
+External network access should be disabled by default for untrusted playground content.
+
+Require authorization before loading external scripts or resources.
+
+## 14. Code execution architecture
+
+Provide clearly separated execution modes.
+
+### Mode A: Native offline utilities
+
+Execute supported transformations, calculations, parsers and other implemented tools directly on the device.
+
+### Mode B: Isolated web playground
+
+Execute HTML, CSS and JavaScript inside the restricted preview environment.
+
+### Mode C: Authorized remote execution
+
+Execute user-approved commands on a configured SSH server.
+
+### Mode D: Optional external runtime integration
+
+Integrate with an independently installed compatible runtime, such as Termux, using its documented and authorized interfaces.
+
+### Mode E: Optional self-hosted development runner
+
+Provide a secure remote execution service with isolated environments and resource limits.
+
+Do not claim Android can directly execute every programming language.
+
+Do not implement unrestricted local execution of downloaded binaries.
+
+Do not expose Apex application credentials to user scripts.
+
+## 15. REST API client
+
+Create a complete Postman-inspired API client.
+
+Support:
+
+- GET
+- POST
+- PUT
+- PATCH
+- DELETE
+- HEAD
+- OPTIONS
+
+Request editor:
+
+- URL
+- Query parameters
+- Headers
+- Cookies
+- Authentication
+- Request body
+- Connection timeout
+- Read timeout
+- Redirect policy
+- TLS configuration
+- Proxy configuration
+
+Request body types:
+
+- None
+- JSON
+- Raw text
+- XML
+- Form URL encoded
+- Multipart form data
+- Binary file
+
+Authentication:
+
+- None
+- Basic authentication
+- Bearer token
+- API key
+- OAuth 2.0 where supported
+- Digest authentication where supported
+- HMAC signatures
+- Custom headers
+
+Never disable certificate validation as a normal feature.
+
+## 16. API response viewer
+
+Display:
+
+- HTTP status
+- Response time
+- Response size
+- Response headers
+- Cookies
+- Redirect chain
+- TLS information where available
+- Raw response
+- Formatted response
+
+Support response previews:
+
+- JSON tree
+- JSON text
+- XML tree
+- HTML preview
+- Plain text
+- Image preview
+- PDF preview
+- Binary metadata
+- Download response
+
+Provide:
+
+- Search response
+- Copy selected values
+- Copy response
+- Save response
+- Export response
+- Compare responses
+- Extract JSON values
+- Generate data models
+- Generate sample documentation
+
+Limit response size and safely handle malformed or oversized responses.
+
+## 17. API collections and environments
+
+Support:
+
+- Collections
+- Nested folders
+- Saved requests
+- Request duplication
+- Request history
+- Favorite requests
+- Request descriptions
+- Tags
+- Collection variables
+- Environment variables
+- Global variables
+- Secret variables
+
+Default environments:
+
+- Local
+- Development
+- Testing
+- Staging
+- Production
+
+Support expressions such as:
+
+    {{base_url}}/api/employees
+    {{access_token}}
+    {{company_id}}
+
+Store secrets separately from ordinary collection data.
+
+Provide import and export for supported Postman collection formats, cURL commands and Apex collection formats.
+
+Document unsupported import features.
+
+## 18. API authentication workflow
+
+Provide reusable authentication configurations.
+
+Support:
+
+- Login request
+- Token extraction
+- Access token storage
+- Refresh token request
+- Token expiration detection
+- Authorization header injection
+- Cookie-based authentication
+- OAuth PKCE where applicable
+
+Allow users to define a controlled authentication sequence.
+
+Example:
+
+    POST /login
+        Extract access_token
+        Extract refresh_token
+        Save encrypted credentials
+        Execute authorized API request
+        Refresh token when eligible
+
+Prevent infinite refresh loops.
+
+Never expose tokens in execution logs.
+
+Do not send authentication headers to unrelated redirect destinations.
+
+## 19. API testing and collection runner
+
+Support declarative assertions:
+
+- Status code equals expected value
+- Response time below threshold
+- Header exists
+- Header equals expected value
+- JSON property exists
+- JSON property equals expected value
+- JSON schema validation
+- Response contains text
+- Response matches regular expression
+
+Allow:
+
+- Run individual test
+- Run collection
+- Run selected requests
+- Run requests sequentially
+- Controlled parallel execution
+- Iteration with CSV or JSON data
+- Environment selection
+- Test reports
+- Export results
+
+Use bounded execution and cancellation.
+
+Do not provide unrestricted JavaScript test scripts unless a genuinely isolated runtime is implemented.
+
+## 20. API request code generator
+
+Generate equivalent requests for:
+
+- cURL
+- JavaScript Fetch
+- Axios
+- React Native
+- PHP cURL
+- PHP HTTP clients where applicable
+- Python requests
+- Kotlin OkHttp
+- Retrofit interface
+- Java HttpClient
+- C# HttpClient
+- PowerShell Invoke-RestMethod
+- Node.js Fetch
+
+Support copying and exporting generated code.
+
+Redact secret values by default.
+
+## 21. GraphQL client
+
+Implement:
+
+- Query editor
+- Mutation editor
+- Variables editor
+- Operation name
+- Headers
+- Authentication
+- Schema introspection where permitted
+- Schema explorer
+- Response viewer
+- Saved queries
+- Request history
+
+Require explicit execution of mutations.
+
+Handle servers that disable introspection.
+
+## 22. WebSocket and real-time API client
+
+Support:
+
+- ws and wss connections
+- Custom headers
+- Authentication
+- Text messages
+- JSON messages
+- Binary messages
+- Incoming message history
+- Outgoing message history
+- Connection status
+- Ping and pong
+- Reconnection policy
+- Message timestamps
+- Export conversation log
+
+Use secure connections by default.
+
+Provide optional support for:
+
+- Server-Sent Events
+- Socket.IO through a compatible client
+- MQTT through an optional integration
+
+Clearly distinguish these protocols.
+
+## 23. Webhook developer tools
+
+Provide:
+
+- Webhook request builder
+- Webhook payload generator
+- HMAC signature generator
+- Signature verification
+- Timestamp validation
+- Request history
+- Replay selected test payload
+- JSON payload templates
+- Webhook response inspection
+
+For incoming webhook testing, support:
+
+- Explicitly enabled local listener
+- Authorized self-hosted webhook relay
+- Integration with Apex Automate
+
+Require authentication, request limits, expiration and explicit activation.
+
+Do not expose an unauthenticated public webhook receiver.
+
+## 24. SSH connection manager
+
+Create a professional SSH client.
+
+Support:
+
+- SSH2
+- Hostname or IP address
+- Custom port
+- Username
+- Password authentication
+- Private key authentication
+- Passphrase-protected keys
+- Keyboard-interactive authentication where supported
+- Saved connections
+- Connection folders
+- Favorite connections
+- Connection history
+- Jump hosts where supported
+- Connection timeout
+- Keepalive
+- Reconnection
+
+Display host-key fingerprints.
+
+Require verification for unknown hosts.
+
+Block unexpected host-key changes until reviewed.
+
+Never silently accept all host keys.
+
+## 25. SSH terminal
+
+Implement an interactive terminal emulator with a maintained terminal rendering component.
+
+Support:
+
+- PTY sessions
+- ANSI escape sequences
+- UTF-8
+- Terminal colors
+- Cursor movement
+- Scrollback
+- Multiple sessions
+- Session tabs
+- Split sessions where practical
+- Terminal search
+- Copy and paste
+- Text selection
+- Font customization
+- Landscape mode
+- External keyboard
+- Session disconnect
+- Reconnection
+
+Provide an extended keyboard containing:
+
+- Ctrl
+- Alt
+- Esc
+- Tab
+- Arrow keys
+- Home
+- End
+- Page Up
+- Page Down
+- Pipe
+- Backslash
+- Tilde
+- Function keys
+
+Support terminal applications such as nano, vim, top and htop to the extent supported by the emulator.
+
+Do not pretend to maintain a remote shell session after the connection has been lost.
+
+## 26. SSH key manager
+
+Support:
+
+- Generate Ed25519 keys
+- Generate RSA keys where necessary
+- Import compatible private keys
+- Export public keys
+- Copy public keys
+- Display fingerprints
+- Assign keys to connections
+- Key descriptions
+- Key rotation reminders
+- Delete keys
+
+Encrypt private keys at rest.
+
+Require additional authorization before exporting private key material.
+
+Do not upload private keys to external services.
+
+## 27. Server manager
+
+Allow users to register:
+
+- Ubuntu servers
+- Debian servers
+- CentOS servers
+- Other Linux servers
+- Shared hosting
+- Development machines
+- Raspberry Pi devices
+- Docker hosts
+
+Each server should contain:
+
+- Name
+- Hostname
+- IP address
+- SSH connection
+- Environment
+- Hosting provider
+- Associated projects
+- Associated domains
+- Services
+- Monitoring endpoints
+- Notes
+- Tags
+
+Display available server information through authorized SSH commands or authenticated APIs.
+
+## 28. Server monitoring
+
+Support authorized monitoring of:
+
+- CPU usage
+- Memory usage
+- Swap usage
+- Disk usage
+- Load average
+- Uptime
+- Network statistics
+- Running processes
+- Systemd service status
+- Docker container status
+- Nginx status
+- Apache status
+- MySQL status
+- Python application service status
+- Application health endpoints
+
+Use actual server responses.
+
+Provide:
+
+- Historical charts
+- Thresholds
+- Health indicators
+- Manual refresh
+- Configurable monitoring interval
+- Failure alerts
+- Recovery alerts
+
+Integrate scheduled monitoring with Apex Automate.
+
+Clearly distinguish intermittent phone-based monitoring from continuous server-side monitoring.
+
+## 29. Server command library
+
+Provide reusable, editable command templates for authorized server administration.
+
+Categories:
+
+- Linux basics
+- Disk management
+- Memory management
+- Process management
+- Systemd
+- Nginx
+- Apache
+- PHP
+- Python
+- MySQL
+- Git
+- Docker
+- Networking
+- Log inspection
+- Backup
+- Deployment
+
+Example commands:
+
+    df -h
+    free -m
+    uptime
+    systemctl status nginx
+    journalctl -u nginx --since today
+    docker ps
+    git status
+    nginx -t
+
+Display a command preview before execution.
+
+Classify commands as read-only, modifying, privileged or destructive.
+
+Require confirmation for sensitive operations.
+
+Do not automatically execute commands found in documentation, API responses or AI-generated text.
+
+## 30. Deployment manager
+
+Create configurable deployment workflows.
+
+Support:
+
+- Select server
+- Select project
+- Select Git branch
+- Configure deployment commands
+- Pre-deployment checks
+- Backup step
+- Deployment execution
+- Health verification
+- Deployment history
+- Rollback procedure
+
+Example PHP deployment:
+
+    Verify target directory
+    Check Git status
+    Pull approved branch
+    Install approved dependencies
+    Verify application health
+
+Example Python deployment:
+
+    Verify project directory
+    Update approved source
+    Install dependencies in virtual environment
+    Restart authorized service
+    Check service status
+    Verify health endpoint
+
+Example React deployment:
+
+    Verify project directory
+    Install approved dependencies
+    Build project
+    Publish generated assets
+    Verify website
+
+Never execute production deployments without explicit authorization.
+
+Do not guarantee rollback unless a tested rollback mechanism exists.
+
+## 31. SFTP and remote file manager
+
+Implement:
+
+- SFTP
+- Local and remote dual-pane browser
+- Remote directory navigation
+- Upload
+- Download
+- Create directory
+- Rename
+- Move
+- Delete
+- File permissions where supported
+- File properties
+- Transfer queue
+- Progress
+- Transfer speed
+- Estimated completion
+- Cancellation
+- Retry
+- Resume where supported
+
+Support opening authorized remote text files in the code editor.
+
+Use safe temporary files.
+
+Detect remote file changes before overwriting.
+
+Verify successful transfers before deleting source files.
+
+Integrate Apex File Explorer where available.
+
+## 32. Additional file transfer protocols
+
+Provide optional support for:
+
+- SCP
+- WebDAV
+- SMB2/SMB3
+- FTPS
+- HTTPS file transfer
+
+Keep insecure FTP disabled by default.
+
+Warn users about plaintext credentials and data transmission.
+
+Use maintained protocol implementations.
+
+## 33. Database connection manager
+
+Support a provider-based database architecture.
+
+Target database types:
+
+- Local SQLite
+- MySQL
+- MariaDB
+- PostgreSQL
+- Microsoft SQL Server
+- MongoDB through an authorized API
+- Other databases through optional adapters
+
+Connection configuration:
+
+- Connection name
+- Host
+- Port
+- Database
+- Username
+- Authentication
+- TLS
+- SSH tunnel
+- Environment
+- Read-only mode
+- Timeout
+
+Use validated Android-compatible database drivers where practical.
+
+Where direct database access is unsuitable, provide a secure authenticated server-side database gateway.
+
+Do not embed production database credentials in the APK.
+
+Do not require publicly exposing database ports.
+
+## 34. Database explorer
+
+Display supported database metadata:
+
+- Databases
+- Schemas
+- Tables
+- Views
+- Columns
+- Primary keys
+- Foreign keys
+- Indexes
+- Constraints
+- Stored procedures
+- Functions
+- Triggers
+
+Provide:
+
+- Search
+- Favorites
+- Table structure
+- Table data
+- Row count where practical
+- Database size where available
+- Table size where available
+- Relationship visualization
+
+Clearly label unsupported metadata features.
+
+## 35. SQL query editor
+
+Create a professional SQL workspace.
+
+Support:
+
+- SQL syntax highlighting
+- Multiple query tabs
+- Query formatting
+- Query history
+- Saved queries
+- Execute selected statement
+- Execute current statement
+- Query parameters
+- Result grid
+- Pagination
+- Query duration
+- Rows affected
+- Execution errors
+- Cancellation where supported
+- EXPLAIN
+- Execution plan visualization where supported
+
+Support database-specific SQL dialects.
+
+Use read-only connections by default for production environments.
+
+Require confirmation for:
+
+- DELETE
+- UPDATE
+- DROP
+- TRUNCATE
+- ALTER
+- CREATE
+- GRANT
+- Other modifying statements
+
+Warn about UPDATE or DELETE statements without restrictive conditions.
+
+Do not rely solely on keyword matching for database security.
+
+Enforce read-only restrictions using database-level permissions.
+
+## 36. Visual database data editor
+
+Support:
+
+- View records
+- Search records
+- Sort records
+- Filter records
+- Insert record
+- Edit record
+- Delete record
+- Duplicate record
+- Export selected records
+- Import validated data
+
+Generate parameterized operations.
+
+Use primary keys or another verified unique identifier when updating records.
+
+Disable unsafe row editing when a unique row cannot be identified.
+
+Provide transaction preview and rollback where supported.
+
+## 37. Database schema designer
+
+Create a visual ER diagram editor.
+
+Support:
+
+- Create tables
+- Add columns
+- Define data types
+- Primary keys
+- Foreign keys
+- Unique constraints
+- Indexes
+- Default values
+- Nullable columns
+- Relationships
+- Drag-and-drop table placement
+- Zoom
+- Pan
+- Auto layout
+- Relationship labels
+
+Generate SQL for supported dialects.
+
+Allow:
+
+- Export SQL
+- Export diagram as image
+- Export schema as JSON
+- Import supported SQL definitions
+- Reverse engineer authorized database schema
+
+Generated migrations must be reviewed before execution.
+
+## 38. SQL query generator
+
+Provide visual query builders for:
+
+- SELECT
+- INSERT
+- UPDATE
+- DELETE
+- JOIN
+- GROUP BY
+- ORDER BY
+- HAVING
+- Aggregate functions
+- Subqueries
+- Common table expressions
+- Window functions
+- Pagination
+
+Generate queries without executing them automatically.
+
+Include support for:
+
+- SUM
+- COUNT
+- AVG
+- MIN
+- MAX
+- ROW_NUMBER
+- RANK
+- DENSE_RANK
+- LAG
+- LEAD
+- PARTITION BY
+
+Provide dialect-aware examples.
+
+## 39. Database import and export
+
+Support:
+
+- CSV
+- JSON
+- SQL
+- TSV
+- SQLite database files
+- XLSX where compatible
+
+Features:
+
+- Column mapping
+- Data type detection
+- Validation
+- Duplicate handling
+- Preview
+- Batch processing
+- Progress
+- Cancellation
+- Error report
+
+For complete server database backups, prefer supported server-side tools.
+
+Do not claim that a partial table export is a complete database backup.
+
+## 40. Git repository manager
+
+Implement Git functionality using a validated Android-compatible implementation.
+
+Support:
+
+- Initialize repository
+- Clone repository
+- Open local repository
+- Repository status
+- View changes
+- Stage files
+- Unstage files
+- Commit
+- Fetch
+- Pull
+- Push
+- Branch listing
+- Create branch
+- Switch branch
+- Merge
+- Tags
+- Commit history
+- File history
+- Diff viewer
+- Stash where supported
+- Remote configuration
+
+Support HTTPS and SSH authentication where available.
+
+Require confirmation before:
+
+- Force push
+- Hard reset
+- Discard changes
+- Delete branch
+- Overwrite files
+
+Do not automatically resolve merge conflicts.
+
+Provide a dedicated conflict review interface.
+
+## 41. GitHub integration
+
+Use official GitHub APIs and authorized authentication.
+
+Support:
+
+- Repository list
+- Repository details
+- Branches
+- Commits
+- Issues
+- Pull requests
+- Releases
+- Actions workflow runs
+- Build status
+- Workflow logs
+- Repository search
+- Notifications
+
+Allow authorized creation and modification of issues and pull requests.
+
+Require confirmation for sensitive repository changes.
+
+Use fine-grained permissions and secure token storage.
+
+Provide optional GitLab and Bitbucket adapters.
+
+## 42. Git diff and file comparison
+
+Support:
+
+- Side-by-side diff
+- Unified diff
+- Added lines
+- Removed lines
+- Modified lines
+- Word-level differences
+- Ignore whitespace
+- Ignore line endings
+- Compare two files
+- Compare two text inputs
+- Compare JSON documents
+- Compare directory summaries
+- Compare database schemas
+
+Provide exportable diff reports.
+
+Support large-file comparison with appropriate memory limits.
+
+## 43. JSON developer studio
+
+Implement:
+
+- JSON formatter
+- JSON minifier
+- JSON validator
+- JSON tree viewer
+- JSON editor
+- JSON path explorer
+- JSON search
+- JSON comparison
+- JSON schema validation
+- JSON schema generation
+- JSON escape
+- JSON unescape
+- JSON sorting
+- JSON flatten
+- JSON unflatten
+- JSON merge
+- JSON property extraction
+
+Conversions:
+
+- JSON to CSV
+- CSV to JSON
+- JSON to XML
+- XML to JSON
+- JSON to YAML
+- YAML to JSON
+- JSON to TypeScript interfaces
+- JSON to Kotlin data classes
+- JSON to Java models
+- JSON to C# classes
+- JSON to Python dataclasses
+- JSON to PHP arrays
+- JSON to SQL insert statements
+
+Clearly document inferred types and ambiguous values.
+
+## 44. XML and YAML studio
+
+Provide:
+
+- XML formatting
+- XML validation
+- XML tree viewer
+- XPath evaluation
+- XML escaping
+- XML unescaping
+- YAML formatting
+- YAML validation
+- YAML tree viewer
+- YAML conversion
+- Configuration comparison
+
+Disable external XML entities and unsafe document processing.
+
+Use safe YAML parsing without arbitrary object construction.
+
+## 45. JWT debugger
+
+Create a dedicated JWT tool.
+
+Support:
+
+- Decode header
+- Decode payload
+- Inspect algorithm
+- Inspect issuer
+- Inspect audience
+- Inspect subject
+- Inspect expiration
+- Inspect issued-at
+- Inspect not-before
+- Display remaining validity
+- Signature verification with authorized keys
+- Test token generation
+
+Support appropriate algorithms through maintained cryptographic libraries.
+
+Clearly distinguish:
+
+- Decoded but unverified token
+- Valid signature
+- Invalid signature
+- Expired token
+- Unsupported algorithm
+- Invalid claims
+
+Never treat decoding as authentication.
+
+Reject insecure algorithm configurations.
+
+Do not upload JWTs to external websites.
+
+## 46. Regular expression laboratory
+
+Create an interactive regex testing tool.
+
+Support:
+
+- Pattern editor
+- Test input
+- Match highlighting
+- Capture groups
+- Named groups
+- Match count
+- Match positions
+- Replacement preview
+- Global matching
+- Case-insensitive matching
+- Multiline mode
+- Dot-all mode
+- Saved patterns
+- Regex library
+
+Provide common patterns for:
+
+- Email
+- Mobile number
+- Indian PIN code
+- PAN format
+- GSTIN format
+- URLs
+- IPv4
+- IPv6
+- Dates
+- Currency
+- Password rules
+- Log entries
+
+Explain that format matching does not establish identity, registration validity or ownership.
+
+Identify the actual regex engine and differences from JavaScript, PHP and Python regex behavior.
+
+Protect against excessive regex execution time.
+
+## 47. Encoding and decoding tools
+
+Implement:
+
+- Base64 encode/decode
+- Base64URL encode/decode
+- URL encode/decode
+- HTML entity encode/decode
+- Unicode escape/unescape
+- JSON escape/unescape
+- Hex encode/decode
+- Binary encode/decode
+- ASCII conversion
+- UTF-8 inspection
+- UTF-16 inspection
+- Punycode conversion
+- MIME Base64
+- Quoted-printable
+- Data URI generation
+- Image to Base64
+- Base64 to image
+
+Support text and authorized file input.
+
+Perform all processing locally by default.
+
+## 48. Hashing and cryptography tools
+
+Implement:
+
+- SHA-256
+- SHA-384
+- SHA-512
+- SHA-3
+- MD5 for legacy checksum comparison
+- SHA-1 for legacy checksum comparison
+- HMAC
+- File checksum
+- Checksum verification
+- Secure random bytes
+- Secure password generator
+- API key generator
+- UUID generator
+- AES-GCM encryption and decryption
+- RSA and Ed25519 signing utilities where supported
+- Public key inspection
+- Certificate fingerprint calculation
+
+Use secure random number generation.
+
+Clearly label obsolete algorithms as unsuitable for modern security purposes.
+
+Do not implement custom cryptographic algorithms.
+
+Require safe key handling and unique nonces.
+
+Do not store plaintext cryptographic inputs in history by default.
+
+## 49. Date, time and number utilities
+
+Provide:
+
+- Unix timestamp converter
+- Milliseconds timestamp converter
+- ISO 8601 converter
+- Timezone converter
+- Date difference calculator
+- Date addition and subtraction
+- Working-day calculator
+- Duration formatter
+- Cron expression builder
+- Cron expression validator
+- Next scheduled occurrences
+- Binary converter
+- Octal converter
+- Decimal converter
+- Hexadecimal converter
+- Bitwise calculator
+- Percentage calculator
+- Byte-size converter
+- Data transfer time estimator
+
+Support IST and configurable timezones.
+
+Handle daylight saving transitions correctly.
+
+## 50. Text processing studio
+
+Provide:
+
+- Character count
+- Word count
+- Line count
+- Byte count
+- Case conversion
+- camelCase conversion
+- PascalCase conversion
+- snake_case conversion
+- kebab-case conversion
+- CONSTANT_CASE conversion
+- Trim whitespace
+- Remove empty lines
+- Remove duplicate lines
+- Sort lines
+- Reverse lines
+- Add prefix
+- Add suffix
+- Find and replace
+- Extract emails
+- Extract URLs
+- Extract numbers
+- Extract regex matches
+- Generate Lorem Ipsum
+- Generate test strings
+- Normalize line endings
+- Compare text
+
+Support chaining transformations.
+
+Integrate reusable transformations with Apex Automate.
+
+## 51. Developer data generator
+
+Generate synthetic development and testing data.
+
+Support:
+
+- UUIDs
+- Random names
+- Synthetic email addresses
+- Sample addresses
+- Phone number placeholders
+- Random dates
+- Random numbers
+- Boolean values
+- Sample products
+- Sample employees
+- Sample invoices
+- Sample attendance records
+- Sample API responses
+- SQL seed data
+- CSV datasets
+- JSON datasets
+
+Allow custom schemas and record counts.
+
+Clearly label generated information as synthetic.
+
+Use reserved domains and safe placeholders where appropriate.
+
+Do not generate datasets using real private personal information.
+
+## 52. PHP development toolkit
+
+Create a dedicated PHP toolkit.
+
+Include generators and references for:
+
+- Procedural mysqli database connection
+- PDO database connection
+- Prepared statements
+- CRUD endpoints
+- JSON API response
+- JWT authentication middleware
+- Access and refresh token flow
+- Input validation
+- File upload
+- Multipart handling
+- CORS configuration
+- CSRF protection
+- Pagination
+- Search filters
+- Rate limiting
+- Webhook verification
+- Password hashing
+- Email configuration
+- .htaccess rules
+- Environment configuration
+- Error handling
+
+Generate secure code using current supported practices.
+
+Do not hardcode credentials.
+
+Do not generate SQL injection-prone examples.
+
+Provide copyable snippets and editable templates.
+
+## 53. React and React Native toolkit
+
+Include generators for:
+
+- React functional components
+- Custom hooks
+- Context providers
+- Zustand stores
+- Redux Toolkit slices
+- Axios instances
+- Axios interceptors
+- Authentication flows
+- Protected routes
+- React Router configuration
+- Expo Router layouts
+- Expo Router tabs
+- SecureStore helpers
+- AsyncStorage helpers
+- SQLite repository patterns
+- Offline synchronization patterns
+- Permission hooks
+- Form validation
+- API service modules
+- Reusable UI components
+- Error boundaries
+- TypeScript interfaces
+
+Provide JavaScript and TypeScript output options.
+
+Allow configurable package versions.
+
+Do not invent compatibility between dependencies.
+
+## 54. Expo and Android development toolkit
+
+Include:
+
+- Expo configuration generator
+- EAS configuration generator
+- EAS workflow templates
+- Android permission reference
+- AndroidManifest.xml generator
+- Gradle configuration templates
+- Package name validator
+- Deep-link configuration
+- App icon size calculator
+- Splash-screen asset reference
+- Version code calculator
+- Semantic version manager
+- SHA-256 signing fingerprint tools
+- APK metadata viewer
+- AAB metadata viewer where supported
+- Dependency compatibility notes
+- Build error knowledge base
+
+Provide common troubleshooting references for:
+
+- Gradle build errors
+- Expo prebuild errors
+- EAS runtime mismatches
+- Android permission errors
+- Dependency conflicts
+- Node and npm configuration
+- Native module configuration
+
+Clearly distinguish offline reference information from live version compatibility checks.
+
+## 55. Python development toolkit
+
+Provide generators and references for:
+
+- Flask application
+- Flask REST API
+- FastAPI application
+- Django models
+- SQLAlchemy models
+- Python requests client
+- Virtual environment setup
+- requirements.txt
+- Environment configuration
+- Logging
+- Exception handling
+- Gunicorn configuration
+- Uvicorn configuration
+- Systemd service configuration
+- Nginx reverse proxy
+- File upload endpoints
+- JSON response handling
+
+Do not automatically execute generated code.
+
+## 56. C# and SQL Server toolkit
+
+Include:
+
+- C# class generator
+- Model generator
+- HttpClient request generator
+- WinForms event handler templates
+- SQL Server connection templates
+- Parameterized SQL queries
+- DataTable conversion
+- JSON serialization
+- LINQ examples
+- Configuration templates
+- Exception handling
+- ClickOnce troubleshooting references
+- Connection string builder
+
+Store real connection strings securely.
+
+Redact passwords in generated documentation.
+
+## 57. DevOps configuration generator
+
+Provide editable templates for:
+
+- Dockerfile
+- Docker Compose
+- Nginx virtual host
+- Apache virtual host
+- Systemd service
+- GitHub Actions
+- Environment variables
+- .gitignore
+- .dockerignore
+- SSH configuration
+- Deployment scripts
+- Backup scripts
+- Cron schedules
+- Reverse proxy configuration
+
+Support preview, validation where possible and export.
+
+Use secure defaults.
+
+Require review before deploying configurations to servers.
+
+## 58. Network diagnostic toolkit
+
+Implement authorized diagnostics:
+
+- DNS lookup
+- Reverse DNS lookup
+- A record lookup
+- AAAA record lookup
+- MX record lookup
+- TXT record lookup
+- CNAME lookup
+- NS record lookup
+- SOA record lookup
+- TCP connectivity test
+- HTTP connectivity test
+- TLS handshake inspection
+- Response latency
+- Local IP information
+- Public IP lookup with consent
+- Network interface information
+- Subnet calculator
+- CIDR calculator
+- IPv4 and IPv6 utilities
+
+Use supported Android APIs and maintained network libraries.
+
+Provide ICMP ping and traceroute only where genuinely supported.
+
+Do not mislabel TCP connection timing as ICMP ping.
+
+Do not implement unauthorized scanning, exploitation or credential attacks.
+
+## 59. SSL and certificate tools
+
+Provide:
+
+- TLS certificate inspection
+- Certificate issuer
+- Subject
+- Subject alternative names
+- Valid-from date
+- Expiration date
+- Remaining validity
+- Certificate chain
+- Signature algorithm
+- Public key information
+- Certificate fingerprint
+- PEM viewer
+- DER viewer
+- Certificate parsing
+- CSR generation where supported
+
+Allow certificate expiration reminders.
+
+Integrate scheduled checks with Apex Automate.
+
+Never encourage disabling TLS verification to resolve certificate errors.
+
+## 60. Website diagnostic tools
+
+Support user-initiated inspection of authorized or publicly accessible websites.
+
+Display:
+
+- HTTP status
+- Redirect chain
+- Response time
+- Response headers
+- Content type
+- Compression
+- Cache headers
+- Security headers
+- TLS information
+- HTML metadata
+- Page title
+- Meta description
+- Canonical URL
+- Open Graph metadata
+- Robots.txt
+- Sitemap availability
+- Structured data presence
+
+Provide actionable diagnostic reports.
+
+Do not claim full vulnerability scanning or complete SEO auditing based only on basic HTTP inspection.
+
+## 61. Frontend design utilities
+
+Include:
+
+- HEX color picker
+- RGB converter
+- HSL converter
+- Color palette generator
+- Gradient generator
+- CSS box-shadow generator
+- CSS border-radius generator
+- CSS glassmorphism generator
+- CSS Flexbox playground
+- CSS Grid playground
+- Contrast ratio calculator
+- Typography scale generator
+- Spacing scale generator
+- CSS unit converter
+- Responsive breakpoint reference
+- SVG preview
+- SVG optimization where supported
+- Icon preview
+- Image dimension inspector
+
+Integrate Apex Gallery for authorized image processing and asset management.
+
+## 62. Documentation workspace
+
+Create a local developer documentation manager.
+
+Support:
+
+- Markdown editor
+- Markdown preview
+- Code blocks
+- Tables
+- Checklists
+- Internal links
+- Project documentation
+- API documentation
+- Architecture notes
+- Database documentation
+- Deployment instructions
+- Troubleshooting notes
+- Export Markdown
+- Export HTML
+- Export PDF through supported implementation
+
+Provide Mermaid diagram rendering in an isolated environment where compatible.
+
+Support OpenAPI JSON and YAML viewing.
+
+Generate API documentation from saved request definitions.
+
+## 63. Code snippet manager
+
+Allow users to:
+
+- Create snippets
+- Edit snippets
+- Delete snippets
+- Duplicate snippets
+- Favorite snippets
+- Assign programming language
+- Add tags
+- Add descriptions
+- Organize folders
+- Search code
+- Copy snippet
+- Export snippet
+- Import snippet
+- Insert snippet into editor
+
+Provide parameterized snippets.
+
+Example:
+
+    function {{function_name}}({{parameters}}) {
+        {{body}}
+    }
+
+Provide built-in snippets for PHP, JavaScript, React, React Native, Python, Kotlin, SQL, Linux and Git.
+
+## 64. Developer knowledge base
+
+Create an offline searchable reference library.
+
+Include:
+
+- HTTP status codes
+- HTTP methods
+- HTTP headers
+- MIME types
+- Git commands
+- Linux commands
+- SQL reference
+- PHP reference
+- JavaScript reference
+- React patterns
+- React Native patterns
+- Kotlin reference
+- Android permissions
+- Docker commands
+- Nginx configuration
+- Regex patterns
+- Cron syntax
+- Common port numbers
+- Unicode reference
+- ASCII reference
+- Keyboard shortcuts
+- OWASP security guidance summaries
+
+Use appropriately licensed reference material.
+
+Display documentation versions and update dates.
+
+Allow custom knowledge articles.
+
+## 65. Log viewer and analyzer
+
+Support authorized local and remote log files.
+
+Features:
+
+- Open log file
+- Large-file streaming
+- Tail log
+- Follow remote log
+- Search
+- Regex filtering
+- Highlight errors
+- Highlight warnings
+- Timestamp parsing
+- Log level filtering
+- JSON log formatting
+- Stack trace grouping
+- Export selected entries
+- Bookmark important entries
+- Compare log sessions
+
+Provide format presets for:
+
+- Nginx
+- Apache
+- PHP
+- Python
+- Node.js
+- Android
+- MySQL
+- Systemd
+- Docker
+- Custom
+
+Do not claim unrestricted access to other Android applications' private logs.
+
+Redact credentials and sensitive values where possible.
+
+## 66. Developer task and bug tracker
+
+Provide lightweight project task management.
+
+Support:
+
+- Tasks
+- Bugs
+- Features
+- Improvements
+- Priorities
+- Status
+- Due dates
+- Labels
+- Notes
+- Reproduction steps
+- Expected result
+- Actual result
+- Attachments
+- Related files
+- Related commits
+- Related API requests
+
+Support Kanban and list views.
+
+Integrate with Apex Planner where available.
+
+Do not duplicate a complete project management application unnecessarily.
+
+## 67. Developer scratchpad
+
+Create a fast scratchpad for:
+
+- Temporary code
+- JSON
+- SQL
+- Notes
+- API payloads
+- Commands
+- Calculations
+- Debugging information
+
+Support multiple scratchpad tabs.
+
+Provide optional automatic expiration.
+
+Exclude sensitive scratchpads from backups and recent previews.
+
+## 68. Developer command palette
+
+Create a universal command palette inspired by VS Code.
+
+Support fuzzy search for:
+
+- Tools
+- Projects
+- Files
+- Snippets
+- API requests
+- Database connections
+- SSH connections
+- Git repositories
+- Documentation
+- Settings
+- Registered commands
+
+Example commands:
+
+    project open AttendanceApp
+    api open IBOS
+    api request health
+    ssh connect vps
+    db connect development
+    json format
+    json validate
+    jwt decode
+    regex test
+    git status
+    server health
+    logs open
+    snippet search mysqli
+    tools search hash
+    theme set matrix
+
+Use registered command handlers.
+
+Do not interpret command palette input as unrestricted Android shell commands.
+
+## 69. Tool chaining and transformation recipes
+
+Allow users to chain compatible developer utilities.
+
+Example:
+
+    Base64 decode
+        ↓
+    JSON parse
+        ↓
+    Extract property
+        ↓
+    Format output
+        ↓
+    Copy result
+
+Another example:
+
+    CSV input
+        ↓
+    Convert to JSON
+        ↓
+    Generate TypeScript interfaces
+        ↓
+    Save snippet
+
+Support:
+
+- Visual recipe builder
+- Input and output previews
+- Saved recipes
+- Reusable recipes
+- Validation
+- Import and export
+- Execution history
+
+Integrate scheduled or event-driven recipes with Apex Automate.
+
+Do not duplicate its complete automation engine.
+
+## 70. Optional AI developer assistant
+
+Integrate available Apex Core SDK AI interfaces.
+
+Provide optional capabilities:
+
+- Explain code
+- Generate code
+- Review code
+- Suggest improvements
+- Explain error messages
+- Generate SQL
+- Generate API requests
+- Generate regular expressions
+- Generate documentation
+- Generate test cases
+- Analyze sanitized logs
+- Explain Git conflicts
+- Suggest configuration changes
+
+Support user-configured AI providers and compatible local models.
+
+AI functionality must remain optional.
+
+Before transmitting data, display what will be sent.
+
+Never automatically upload:
+
+- Private repositories
+- SSH keys
+- API credentials
+- Database passwords
+- Production logs
+- Environment secrets
+
+Treat AI-generated code and commands as untrusted until reviewed.
+
+Never automatically deploy or execute AI-generated commands.
+
+## 71. Secure developer vault
+
+Create a dedicated secure credential manager for DevKit.
+
+Support:
+
+- API keys
+- Access tokens
+- Refresh tokens
+- SSH credentials
+- SSH private keys
+- Database credentials
+- Webhook secrets
+- Environment secrets
+- Encryption keys
+- Custom secure values
+
+Use:
+
+- Android Keystore
+- Authenticated encryption
+- BiometricPrompt
+- PIN or password protection
+- Inactivity lock
+- Secret references
+- Secure clipboard handling
+- Sensitive screen protection
+- Secret access audit
+
+Do not store secrets in ordinary Room columns, logs or exported project definitions.
+
+If Apex Vault exists, integrate through approved capability contracts instead of creating unnecessary duplicate storage.
+
+## 72. Apex Automate integration
+
+Expose registered DevKit capabilities such as:
+
+- devkit.http.request
+- devkit.api.collection.run
+- devkit.server.health.check
+- devkit.certificate.inspect
+- devkit.json.transform
+- devkit.regex.evaluate
+- devkit.file.checksum
+- devkit.git.status
+- devkit.monitor.status
+
+Publish events such as:
+
+- devkit.api.request.completed
+- devkit.api.test.failed
+- devkit.server.unreachable
+- devkit.server.recovered
+- devkit.certificate.expiring
+- devkit.git.operation.completed
+- devkit.deployment.completed
+- devkit.deployment.failed
+- devkit.backup.completed
+
+Use versioned Apex Core SDK contracts.
+
+Require explicit capability authorization.
+
+Do not expose unrestricted SSH command execution as a remotely callable capability.
+
+## 73. Apex ecosystem integration
+
+Integrate with compatible installed applications:
+
+### Apex Launcher
+
+- Open developer workspace
+- Launch favorite tool
+- Connect to selected project
+- Open command palette
+
+### Apex File Explorer
+
+- Open source files
+- Browse project folders
+- Transfer authorized files
+- Share generated reports
+
+### Apex Browser
+
+- Preview web applications
+- Inspect authorized websites
+- Open API documentation
+
+### Apex Gallery
+
+- Inspect design assets
+- Generate developer image assets
+- Manage project screenshots
+
+### Apex Mail
+
+- Prepare development reports
+- Prepare deployment notifications
+- Share API test results
+
+### Apex Planner
+
+- Create development tasks
+- Track bugs
+- Schedule project deadlines
+
+### Apex Automate
+
+- Schedule API tests
+- Monitor servers
+- Check SSL expiration
+- Execute approved transformations
+
+### Apex Backup
+
+- Backup snippets
+- Backup collections
+- Backup workspace configuration
+
+Use secure IPC, explicit caller verification and least-privilege authorization.
+
+## 74. Optional self-hosted backend
+
+The core application must work without a backend.
+
+Provide an optional self-hosted backend using:
+
+- Procedural PHP
+- MySQL
+- Prepared mysqli statements
+- REST APIs
+- HTTPS
+- Secure JWT authentication where appropriate
+- Refresh token rotation
+- Rate limiting
+- Audit logging
+- Device authorization
+
+Backend capabilities:
+
+- Encrypted workspace synchronization
+- API collection synchronization
+- Server-side health monitoring
+- Authorized database gateway
+- Webhook relay
+- Remote execution job management
+- Encrypted backup metadata
+- Device registration
+
+Suggested routes:
+
+    POST /api/auth/login
+    POST /api/auth/refresh
+    POST /api/auth/logout
+    POST /api/devices/register
+    GET  /api/workspaces
+    POST /api/workspaces/sync
+    GET  /api/collections
+    POST /api/collections/sync
+    GET  /api/monitors/status
+    POST /api/webhooks/receive
+    POST /api/database/query
+    POST /api/jobs/create
+    GET  /api/jobs/status
+
+Enforce tenant isolation, server-side authorization and request validation.
+
+Do not implement an endpoint that directly passes arbitrary request input to PHP shell execution.
+
+## 75. Optional remote development runner
+
+For advanced code execution, design a separate self-hosted runner service.
+
+Use isolated execution environments with:
+
+- Non-root execution
+- CPU limits
+- Memory limits
+- Execution timeout
+- Output size limits
+- Temporary filesystem
+- Restricted network access
+- Explicit dependency policy
+- Per-job isolation
+- Cancellation
+- Automatic cleanup
+
+Support selected language runtimes only after security validation.
+
+Never mount production secrets, host Docker sockets or unrestricted host directories into untrusted execution environments.
+
+Treat this feature as an advanced optional phase.
+
+## 76. Developer history and analytics
+
+Record appropriate non-sensitive metadata for:
+
+- Tools used
+- API requests
+- API test runs
+- SSH connections
+- Database queries
+- Git operations
+- File transfers
+- Code transformations
+- Server checks
+- Deployments
+
+Provide:
+
+- Search
+- Filters
+- Favorites
+- Date ranges
+- Clear history
+- Configurable retention
+- Export sanitized reports
+
+Never record plaintext secrets by default.
+
+Make sensitive request bodies and query history opt-in.
+
+## 77. Professional themes
+
+Provide at least 15 themes:
+
+- Apex Cyber Blue
+- VS Code Dark
+- VS Code Light
+- GitHub Dark
+- GitHub Light
+- Matrix Green
+- Dracula
+- Nord
+- Tokyo Night
+- Catppuccin
+- Gruvbox
+- Solarized Dark
+- Retro Amber
+- AMOLED Black
+- Custom Developer Theme
+
+Default palette:
+
+- Background: #080C14
+- Surface: #0F172A
+- Elevated surface: #111827
+- Secondary surface: #1E293B
+- Primary accent: #00D9FF
+- Secondary accent: #7C3AED
+- Success: #22C55E
+- Warning: #F59E0B
+- Error: #EF4444
+- Primary text: #F8FAFC
+- Secondary text: #94A3B8
+- Border: #243244
+
+Use JetBrains Mono or another appropriately licensed monospace font for code and terminal content.
+
+Use Roboto or Inter for general interface text.
+
+Support independent editor, terminal and application themes.
+
+## 78. Desktop-inspired layout
+
+Provide:
+
+- Activity bar
+- Project explorer
+- Tool sidebar
+- Editor tabs
+- Split workspace
+- Bottom terminal panel
+- Output panel
+- Problems panel
+- Status bar
+- Command palette
+
+Adapt the layout to mobile screens using drawers and collapsible panels.
+
+Provide full-screen landscape development mode.
+
+Support external keyboard shortcuts where possible.
+
+Example shortcuts:
+
+- Ctrl+P: Open file
+- Ctrl+Shift+P: Command palette
+- Ctrl+S: Save
+- Ctrl+F: Search
+- Ctrl+H: Replace
+- Ctrl+Tab: Switch tab
+- Ctrl+Z: Undo
+- Ctrl+Shift+Z: Redo
+
+Respect Android and keyboard-reserved shortcuts.
+
+## 79. Home-screen widgets
+
+Create widgets for:
+
+- Favorite developer tools
+- Server health
+- Recent projects
+- Quick API request
+- Certificate expiration
+- Developer scratchpad
+- Quick SSH connection
+- Favorite snippets
+
+Do not expose credentials or sensitive project data on widgets.
+
+Require authentication for protected actions.
+
+## 80. Backup and restoration
+
+Support backup of:
+
+- Projects
+- Workspace definitions
+- API collections
+- Environments
+- SSH connection metadata
+- Database connection metadata
+- Git repository metadata
+- Snippets
+- Documentation
+- Saved recipes
+- Settings
+- Themes
+- Selected history
+
+Provide:
+
+- Local backup
+- Encrypted portable backup
+- Selective restoration
+- Backup integrity verification
+- Version migration
+- Optional scheduled backup through Apex Automate
+
+Exclude secrets by default.
+
+Provide separate explicitly authorized encrypted secret backup with documented recovery limitations.
+
+## 81. Database architecture
+
+Use Room SQLite.
+
+Suggested entities:
+
+- projects
+- project_files
+- project_settings
+- editor_sessions
+- editor_tabs
+- editor_bookmarks
+- api_collections
+- api_folders
+- api_requests
+- api_environments
+- api_variables
+- api_auth_configurations
+- api_request_history
+- api_test_cases
+- api_test_runs
+- api_test_results
+- websocket_connections
+- websocket_messages
+- graphql_queries
+- webhook_configurations
+- webhook_deliveries
+- ssh_connections
+- ssh_key_references
+- ssh_session_metadata
+- servers
+- server_services
+- server_monitors
+- monitor_results
+- command_templates
+- deployment_configurations
+- deployment_runs
+- file_transfer_jobs
+- database_connections
+- database_query_history
+- saved_queries
+- database_schema_snapshots
+- schema_diagrams
+- git_repositories
+- git_operation_history
+- snippets
+- snippet_folders
+- documentation_pages
+- documentation_folders
+- scratchpads
+- developer_tasks
+- developer_bugs
+- tool_favorites
+- tool_history
+- transformation_recipes
+- transformation_steps
+- secret_references
+- certificate_monitors
+- integration_permissions
+- backup_records
+- audit_logs
+- diagnostic_results
+
+Provide:
+
+- Foreign keys
+- Indexes
+- Transactions
+- Database migrations
+- Full-text search where appropriate
+- History retention policies
+
+Do not store plaintext secrets in these entities.
+
+## 82. Project folder structure
+
+Create a modular project:
+
+    ApexDevKit/
+    ├── app/
+    ├── build-logic/
+    ├── gradle/
+    ├── core/
+    │   ├── common/
+    │   ├── model/
+    │   ├── database/
+    │   ├── datastore/
+    │   ├── security/
+    │   ├── networking/
+    │   ├── storage/
+    │   ├── designsystem/
+    │   ├── sdk-integration/
+    │   └── testing/
+    ├── engine/
+    │   ├── editor/
+    │   ├── terminal/
+    │   ├── ssh/
+    │   ├── sftp/
+    │   ├── api/
+    │   ├── graphql/
+    │   ├── websocket/
+    │   ├── database/
+    │   ├── git/
+    │   ├── json/
+    │   ├── regex/
+    │   ├── encoding/
+    │   ├── crypto/
+    │   ├── network/
+    │   ├── monitoring/
+    │   ├── codegen/
+    │   └── transformations/
+    ├── feature/
+    │   ├── dashboard/
+    │   ├── projects/
+    │   ├── codeeditor/
+    │   ├── playground/
+    │   ├── apiclient/
+    │   ├── apitesting/
+    │   ├── graphql/
+    │   ├── websocket/
+    │   ├── webhooks/
+    │   ├── terminal/
+    │   ├── servers/
+    │   ├── filetransfer/
+    │   ├── database/
+    │   ├── sqlstudio/
+    │   ├── schemadesigner/
+    │   ├── git/
+    │   ├── github/
+    │   ├── jsonstudio/
+    │   ├── jwt/
+    │   ├── regex/
+    │   ├── developerutilities/
+    │   ├── codegenerator/
+    │   ├── snippets/
+    │   ├── documentation/
+    │   ├── logs/
+    │   ├── tasks/
+    │   ├── monitoring/
+    │   ├── commandpalette/
+    │   ├── vault/
+    │   ├── integrations/
+    │   ├── backup/
+    │   └── settings/
+    ├── providers/
+    │   ├── sqlite/
+    │   ├── mysql/
+    │   ├── postgresql/
+    │   ├── sqlserver/
+    │   ├── github/
+    │   └── ai/
+    ├── services/
+    ├── widgets/
+    ├── backend-optional/
+    ├── runner-optional/
+    ├── integration-tests/
+    ├── benchmarks/
+    ├── docs/
+    └── .github/workflows/
+
+Start with practical module boundaries.
+
+Avoid unnecessary Gradle module fragmentation during initial implementation.
+
+## 83. Required application screens
+
+Implement progressively:
+
+1. Splash
+2. Onboarding
+3. Dashboard
+4. Developer profile
+5. Project list
+6. Project details
+7. Project explorer
+8. Code editor
+9. Split editor
+10. Editor settings
+11. HTML playground
+12. API collections
+13. API request editor
+14. API response viewer
+15. API environments
+16. API authentication
+17. API history
+18. API test editor
+19. Collection runner
+20. API test reports
+21. GraphQL client
+22. GraphQL schema explorer
+23. WebSocket client
+24. Webhook tools
+25. SSH connections
+26. SSH connection editor
+27. SSH terminal
+28. SSH key manager
+29. Server dashboard
+30. Server details
+31. Server metrics
+32. Service manager
+33. Command library
+34. Deployment manager
+35. Deployment history
+36. SFTP explorer
+37. Transfer queue
+38. Database connections
+39. Database explorer
+40. Table structure
+41. Table data
+42. SQL editor
+43. Query result viewer
+44. Query history
+45. SQL query builder
+46. Schema designer
+47. ER diagram viewer
+48. Database import
+49. Database export
+50. Git repositories
+51. Repository details
+52. Commit history
+53. Branch manager
+54. Git diff viewer
+55. Merge conflict viewer
+56. GitHub repositories
+57. GitHub issues
+58. GitHub pull requests
+59. GitHub Actions
+60. JSON studio
+61. JSON tree viewer
+62. JSON schema tools
+63. XML studio
+64. YAML studio
+65. JWT debugger
+66. Regex laboratory
+67. Encoding tools
+68. Cryptography tools
+69. Timestamp tools
+70. Cron builder
+71. Number converter
+72. Text tools
+73. Data generator
+74. PHP toolkit
+75. React toolkit
+76. React Native toolkit
+77. Android toolkit
+78. Python toolkit
+79. C# toolkit
+80. DevOps toolkit
+81. Network diagnostics
+82. DNS tools
+83. SSL inspector
+84. Website diagnostics
+85. Color tools
+86. CSS playground
+87. Snippet manager
+88. Snippet editor
+89. Documentation workspace
+90. Markdown editor
+91. Log viewer
+92. Developer tasks
+93. Bug tracker
+94. Scratchpad
+95. Command palette
+96. Recipe builder
+97. AI assistant
+98. Credential vault
+99. Integration manager
+100. Backup manager
+101. Restore manager
+102. Theme gallery
+103. Theme editor
+104. Security settings
+105. Diagnostics
+106. General settings
+107. About application
+
+Do not implement placeholder screens merely to satisfy this list.
+
+## 84. Security requirements
+
+Implement a complete security threat model.
+
+Address:
+
+- Malicious source files
+- Unsafe HTML previews
+- Untrusted JavaScript
+- Malformed API responses
+- Oversized JSON and XML
+- XML external entities
+- Unsafe YAML parsing
+- Regex denial of service
+- Path traversal
+- Malicious archives
+- SQL injection
+- Command injection
+- Credential exposure
+- SSH host impersonation
+- Invalid TLS certificates
+- Unauthorized IPC
+- Webhook replay
+- Imported collection attacks
+- Untrusted AI-generated instructions
+- Accidental production modifications
+
+Implement:
+
+- Secure secret storage
+- Least-privilege access
+- TLS verification
+- SSH host verification
+- Sensitive action confirmation
+- Read-only production defaults
+- Input size limits
+- Execution timeouts
+- Cancellation
+- Safe parsing
+- Sanitized logging
+- Secure temporary files
+- Capability authorization
+
+Never silently execute code or commands obtained from external content.
+
+## 85. Performance requirements
+
+Optimize for mid-range Android devices including OnePlus Nord CE 2.
+
+Implement:
+
+- Lazy tool initialization
+- Incremental project indexing
+- Efficient text buffers
+- Virtualized editor rendering
+- Paged database results
+- Streaming file transfers
+- Bounded API response processing
+- Background parsing
+- Bounded concurrency
+- Cancellation
+- Efficient search indexes
+- Memory-aware caching
+- Battery-efficient monitoring
+
+Do not load every development engine at startup.
+
+Avoid permanent foreground services unless a supported active operation requires one.
+
+Provide benchmark targets and measure actual performance.
+
+## 86. Testing requirements
+
+Implement unit, integration and UI tests for:
+
+- Project detection
+- Editor file operations
+- Large-file handling
+- Syntax highlighting
+- API requests
+- API authentication
+- API assertions
+- Environment resolution
+- HTTP redirects
+- TLS failures
+- Response size limits
+- JSON parsing
+- XML parsing
+- YAML parsing
+- JWT verification
+- Regex timeouts
+- Cryptographic test vectors
+- SSH authentication
+- SSH host-key verification
+- SFTP transfers
+- Database permissions
+- Parameterized queries
+- Git operations
+- Merge conflicts
+- Import validation
+- Secret redaction
+- Database migrations
+- Backup restoration
+- Process death
+- Permission revocation
+- Network interruption
+- Apex IPC authorization
+
+Use local test servers and synthetic data.
+
+Do not run destructive integration tests against production systems.
+
+Test on OnePlus Nord CE 2 and other available physical devices.
+
+## 87. Implementation roadmap
+
+### Phase 0 – Architecture and foundation
+
+- Inspect Apex Core SDK
+- Define module architecture
+- Establish tool registry
+- Establish secure storage
+- Create design system
+- Define database schema
+- Create security threat model
+
+### Phase 1 – Offline developer toolbox
+
+- Dashboard
+- Tool search
+- Favorites
+- JSON tools
+- Encoding tools
+- JWT debugger
+- Regex laboratory
+- Hash tools
+- UUID generator
+- Timestamp tools
+- Text utilities
+- Color tools
+- Snippet manager
+
+### Phase 2 – API development workstation
+
+- REST API client
+- Response viewer
+- Authentication
+- Collections
+- Environments
+- Request code generator
+- API assertions
+- Collection runner
+- GraphQL
+- WebSocket client
+
+### Phase 3 – Code editor and project workspace
+
+- Project management
+- Project detection
+- Source code editor
+- Syntax highlighting
+- Multiple tabs
+- Search and replace
+- HTML playground
+- Markdown documentation
+
+### Phase 4 – SSH and server management
+
+- SSH connections
+- Terminal emulator
+- SSH key manager
+- SFTP
+- Server information
+- Command library
+- Log viewer
+- Server monitoring
+
+### Phase 5 – Database workstation
+
+- Local SQLite
+- Secure database provider interfaces
+- MySQL integration
+- SQL editor
+- Result grid
+- Schema explorer
+- Query builder
+- ER diagram designer
+- Import and export
+
+### Phase 6 – Git and repository management
+
+- Local repositories
+- Clone
+- Status
+- Commit
+- Fetch
+- Pull
+- Push
+- Branches
+- Diff viewer
+- GitHub integration
+
+### Phase 7 – Professional developer tools
+
+- PHP toolkit
+- React toolkit
+- React Native toolkit
+- Android toolkit
+- Python toolkit
+- C# toolkit
+- DevOps toolkit
+- Documentation
+- Bug tracker
+- Transformation recipes
+
+### Phase 8 – Apex ecosystem
+
+- Apex Core SDK capabilities
+- Apex Launcher
+- Apex Automate
+- Apex File Explorer
+- Apex Planner
+- Apex Backup
+- Widgets
+- Command palette
+
+### Phase 9 – Advanced optional services
+
+- Self-hosted PHP/MySQL backend
+- Webhook relay
+- Remote development runner
+- AI assistant
+- Advanced monitoring
+- Workspace synchronization
+
+### Phase 10 – Production release
+
+- Security audit
+- Performance optimization
+- Physical device testing
+- Accessibility testing
+- Dependency license review
+- Documentation
+- Release signing
+- APK and AAB generation
+
+Build and test after every phase.
+
+## 88. Mandatory development rules
+
+1. Build a real native Android application.
+2. Reuse Apex Core SDK where available.
+3. Keep core developer utilities offline.
+4. Do not require registration.
+5. Do not require a paid backend.
+6. Do not implement fake API clients.
+7. Do not implement fake SSH terminals.
+8. Do not fabricate database results.
+9. Do not fabricate server metrics.
+10. Do not claim unsupported language execution.
+11. Use maintained libraries.
+12. Protect credentials.
+13. Verify TLS certificates.
+14. Verify SSH host keys.
+15. Use least-privilege permissions.
+16. Default production connections to read-only.
+17. Require confirmation for destructive actions.
+18. Do not execute untrusted project scripts automatically.
+19. Do not execute AI-generated commands automatically.
+20. Validate imported workflows and collections.
+21. Keep network operations cancellable.
+22. Enforce resource limits.
+23. Preserve unsaved editor changes.
+24. Handle process recreation.
+25. Handle network interruptions.
+26. Provide meaningful errors.
+27. Provide real automated tests.
+28. Document unsupported functionality.
+29. Generate compilable code.
+30. Do not release unfinished placeholder features.
+
+## 89. Expected deliverables
+
+Generate:
+
+- Complete Android Studio project
+- Modular Kotlin source code
+- Jetpack Compose UI
+- Offline developer utility engine
+- Project workspace manager
+- Source code editor
+- REST API client
+- API collection runner
+- GraphQL client
+- WebSocket client
+- SSH terminal
+- SSH key manager
+- SFTP file manager
+- Server monitoring
+- Database provider architecture
+- SQL editor
+- Database schema designer
+- Git client
+- GitHub integration
+- Developer code generators
+- Snippet manager
+- Documentation workspace
+- Secure credential vault
+- Apex SDK integration
+- Optional backend
+- Optional remote runner
+- Room migrations
+- Automated tests
+- Security tests
+- Performance benchmarks
+- GitHub Actions workflows
+- README
+- Architecture documentation
+- Database documentation
+- API documentation
+- Security documentation
+- APK build instructions
+- AAB build instructions
+
+## 90. Required initial planning output
+
+Before implementation, generate:
+
+1. Complete system architecture.
+2. Apex Core SDK dependency assessment.
+3. Module dependency graph.
+4. Tool registry specification.
+5. Database ER diagram.
+6. Code editor library comparison.
+7. Terminal emulator library comparison.
+8. SSH library comparison.
+9. Git library compatibility assessment.
+10. Database driver compatibility assessment.
+11. API client architecture.
+12. Secure credential architecture.
+13. Project workspace architecture.
+14. Code execution capability matrix.
+15. Server monitoring architecture.
+16. Apex IPC contracts.
+17. Android permission matrix.
+18. Security threat model.
+19. Dependency licensing assessment.
+20. Navigation graph.
+21. Screen responsibility matrix.
+22. Performance benchmarking plan.
+23. Implementation roadmap.
+24. Acceptance criteria for each phase.
+
+After completing the architecture, implement Phase 0 and Phase 1.
+
+Run the Gradle build and available automated tests.
+
+Report:
+
+- Files created
+- Files modified
+- SDK modules reused
+- Missing SDK modules
+- Dependencies selected
+- Build results
+- Test results
+- Working features
+- Unsupported features
+- Known limitations
+- Remaining tasks
+
+Maintain a persistent implementation checklist.
+
+Continue development phase by phase.
+
+The final application must become a reliable, secure and extensible portable developer workstation rather than a collection of disconnected utility screens.

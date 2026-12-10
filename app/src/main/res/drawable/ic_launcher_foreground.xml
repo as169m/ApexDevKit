@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Bold geometric developer emblem centered in 66dp safe zone -->
+    <!-- Outer Apex prism frame -->
+    <path
+        android:fillColor="#7C3AED"
+        android:pathData="M54,23 L81,38.5 L81,69.5 L54,85 L27,69.5 L27,38.5 Z" />
+    <!-- Inner dark slate core -->
+    <path
+        android:fillColor="#0F172A"
+        android:pathData="M54,28.5 L76,41.2 L76,66.8 L54,79.5 L32,66.8 L32,41.2 Z" />
+    <!-- Terminal prompt chevron > in electric cyan -->
+    <path
+        android:fillColor="#00D9FF"
+        android:pathData="M39,43 L44.5,43 L54.5,54 L44.5,65 L39,65 L49,54 Z" />
+    <!-- Terminal cursor underscore _ in bright cyan -->
+    <path
+        android:fillColor="#00D9FF"
+        android:pathData="M56,60 L70,60 L70,65 L56,65 Z" />
+    <!-- Apex spark dot -->
+    <path
+        android:fillColor="#22C55E"
+        android:pathData="M65,45 m-3.5,0 a3.5,3.5 0 1,0 7,0 a3.5,3.5 0 1,0 -7,0" />
+</vector>

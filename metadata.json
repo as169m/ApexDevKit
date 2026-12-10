@@ -1,0 +1,6 @@
+{
+  "name": "Apex DevKit",
+  "description": "Offline-first native developer workstation for Android featuring JSON, JWT, Regex, Crypto, Encoding, API Client, Code Editor, Snippets, TLS/Network Diagnostics, and Secure Vault.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

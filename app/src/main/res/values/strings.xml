@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Apex DevKit</string>
+    <string name="app_tagline">Ultimate Developer Workstation</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_projects">Projects</string>
+    <string name="nav_tools">Tools</string>
+    <string name="nav_terminal">Console</string>
+    <string name="nav_settings">Settings</string>
+    <string name="command_palette_hint">Jump to tool, snippet, or command…</string>
+    <string name="offline_ready_badge">Offline-First</string>
+</resources>
